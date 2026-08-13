@@ -43,14 +43,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GabrielPitoli&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Gabriel's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielPitoli&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="150" />
-</p>
-
----
 
 ## 📫 Connect with me
 
